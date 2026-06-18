@@ -934,28 +934,8 @@ export default function Gallery() {
                     );
                   })}
 
-                  {manual.length > 0 && (
-                    <Section
-                      title="Manual uploads"
-                      titleIcon={Camera}
-                      subtitle="· no flight"
-                      count={manual.length}
-                      defaultOpen
-                    >
-                      <ImageGrid
-                        images={manual}
-                        onSelect={(img, _maskUrl, anchor) =>
-                          openLightbox(img, field.field_name, "Manual upload", undefined, anchor)
-                        }
-                      />
-                    </Section>
-                  )}
-
-                  {byFlight.length === 0 && manual.length === 0 && (
-                    <div className="flex items-center gap-2 text-xs text-muted-foreground py-1">
-                      <ImageOff className="h-4 w-4" /> No images for this field yet.
-                    </div>
-                  )}
+                  
+                  
                 </div>
               </Section>
             </Card>
